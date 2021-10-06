@@ -1,1 +1,4 @@
-Welcome to the Stacks-Wiki-Group-3 wiki!
+
+# Sample home page.
+
+General information about our project.
