@@ -1,6 +1,4 @@
-# Front-End (Client-Side) Developer
-
-## Who is a Front End Developer?
+## Who is a Front-End Developer?
 
 In front-end web development, the latter commonly addresses the interface, which a user can view and directly experience. It concerns the overall presentation: style, feel, and look. Hence, it is also called client-side (‘client’: technical word for the generic user).
 
