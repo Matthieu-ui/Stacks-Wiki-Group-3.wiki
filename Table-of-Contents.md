@@ -1,3 +1,7 @@
-[Front-End Developer](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/Front-End-Developer-(Client-Side))
+[Table of Contents](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/Table-of-Contents)
 
-[The Different Types of Stacks](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/The-Different-Types-of-Stacks)
+* [Home](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki)
+
+* [Front-End Developer](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/Front-End-Developer-(Client-Side))
+
+* [The Different Types of Stacks](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/The-Different-Types-of-Stacks)
