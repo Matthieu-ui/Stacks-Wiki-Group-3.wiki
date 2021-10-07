@@ -1,4 +1,29 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+##MEAN Stack
+
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+***
+
+##MERN Stack
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+***
+
+##Django Stack
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+***
+
+##Ruby on Rails Stack
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+***
+
+##LAMP Stack
 
 
 ***
