@@ -1,29 +1,29 @@
-## MEAN Stack
+## MEAN
 
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
 
 
-## MERN Stack
+## MERN 
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
 
 
-## Django Stack
+## Django
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
 
 
-## Ruby on Rails Stack
+## Ruby on Rails
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
 
 
-## LAMP Stack
+## LAMP
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
