@@ -1,1 +1,0 @@
-Information about backend stack development
