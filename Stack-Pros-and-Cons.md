@@ -9,7 +9,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 `Cons`
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-===
+***
 
 
 ## MERN
@@ -21,7 +21,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 `Cons`
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-
+***
 
 ## Django
 
@@ -32,7 +32,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 `Cons`
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-
+***
 
 
 ## Ruby on Rails
@@ -44,7 +44,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 `Cons`
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-
+***
 
 
 ## LAMP
@@ -56,7 +56,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 `Cons`
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-
+***
 
 
 
