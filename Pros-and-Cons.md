@@ -1,0 +1,48 @@
+# Pros and Cons Using Different Types of Stacks
+
+## MEAN 
+
+Pros 
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+Cons
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+
+## MERN
+
+Pros 
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+Cons
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+
+## Django
+
+Pros 
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+Cons
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+
+## Ruby on Rails
+
+Pros 
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+Cons
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+
+## LAMP
+
+Pros 
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+Cons
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+
+
