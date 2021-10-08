@@ -1,10 +1,8 @@
 # Pros and Cons When Using Different Types of Stacks.
-
+***
 ## MEAN 
 
 Pros 
-***
-
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
 Cons
