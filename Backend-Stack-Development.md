@@ -22,7 +22,9 @@ By Intisar Osman
 Citations:
 
 https://fullscale.io/blog/top-5-tech-stacks/
+
 https://engineering.csiworld.in/back-end-stack-guide-to-become-full-stack-developer-52edde214bc6
+
 https://learn.g2.com/backend-technology-stack
 
 
