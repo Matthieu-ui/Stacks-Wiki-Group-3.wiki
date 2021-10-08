@@ -1,6 +1,6 @@
 * [Home](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki)
 
-* [What a stack is?](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/WHAT-A-STACK-IS%3F)
+* [What is a stack?](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/WHAT-A-STACK-IS%3F)
 
 * [Front-End Developer](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/Front-End-Developer-(Client-Side))
 
