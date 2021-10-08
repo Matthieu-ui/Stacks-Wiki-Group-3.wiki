@@ -60,7 +60,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
 Created by Matthieu Felker
 
-[Matthieufelker.com](http://matthieufelker.herokuapp.com/)_
+[Matthieufelker.com](http://matthieufelker.herokuapp.com/)
 
 Citations: 
 
