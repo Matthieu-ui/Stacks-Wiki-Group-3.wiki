@@ -62,7 +62,7 @@ The LAMP stack is a classic technology stack with large community support that i
 
 ***
 
-    Written by Hanan Osman
+Written by Hanan Osman
 
 ### Citations
 
