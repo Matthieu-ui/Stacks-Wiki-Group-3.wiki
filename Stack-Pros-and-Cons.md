@@ -58,7 +58,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 ***
 
-Written by Matthieu Felker
+Created by Matthieu Felker
 
 Citations: 
 
