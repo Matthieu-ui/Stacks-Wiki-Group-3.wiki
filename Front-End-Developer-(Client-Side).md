@@ -1,30 +1,26 @@
-## Who is a Front-End Developer?
+## What is Front-End Development?
 
-In front-end web development, the latter commonly addresses the interface, which a user can view and directly experience. It concerns the overall presentation: style, feel, and look. Hence, it is also called client-side (‘client’: technical word for the generic user).
-
-The approach requires such technologies as HTML, CSS, and JavaScript. They are to convert code data into a graphical interface.
+Front-end (client-side) web development is the practice of producing HTML, CSS, and JavaScript for a website or application that a user can see and interact with directly (colors, fonts, buttons, navigations, animations, etc). The tools and techniques used to create the front end of a website change rapidly; front-end developers need to maintain their knowledge of how the field is changing and progressing.
 
 * HyperText Markup Language (HTML) is the basic framework or bare structure of any website.
 * Cascading Style Sheets (CSS) determines the visual presentation of an HTML document.
-* JavaScript determines how the elements interact
-* The front-end vs full-stack developer writes the code for this client-side. Visuals are only one feature of user experience, which also relates to operation, responsiveness, speed, and so on.
+* JavaScript determines how the elements interact on a page.
 
-A front-end developer vs full stack can create sites requiring no server-side features (e.g. databases); those are called static sites, the very basic website type. For more complex websites, they work with server-side programmers and other professionals.
+## Front-End Developer Skills and Responsibilities
 
-## Skills and Responsibilities
+The objective of designing a site is to ensure that users see information in a format that is relevant and easy to read. Content is displayed on a wide variety of devices with varying screen sizes and resolutions, thus the developer must take into consideration these aspects when designing the site. Sites must load correctly across different browsers (cross-browser), different operating systems (cross-platform), and different devices (cross-device). Factoring in all of these details requires careful planning on the side of the developer.
 
-Being a front-end programmer even is no mean task. Some responsibilities required include the following:
+Some responsibilities required include the following:
 
 * Balancing functionality (technical) with aesthetics (creative)
 * Mobile responsiveness
 * Optimizing for speed and efficiency
 * Enhancing user experience
 
-These responsibilities, however, can only be fulfilled when the frontend developer is adequately equipped in:
+These responsibilities, however, can only be fulfilled when the front-end developer is adequately proficient in:
 
-* HTML, CSS, and Javascript programming proficiency
-* Proficiency in these is a no-brainer. These three technologies are foundational tools.
-* Proficiency in front-end programming frameworks. Different Javascript and CSS frameworks are necessary for specific needs. They should be applied -depending on the required features. Top Javascript frameworks include Angular, React, Vue.js, etc.; top CSS frameworks include Bootstrap, Semantic UI, Bulma, and so on.
+* HTML, CSS, and Javascript 
+* Front-end programming frameworks. Different Javascript and CSS frameworks are necessary for specific needs and requirements. Top Javascript frameworks include Angular, React, Vue.js, etc.; top CSS frameworks include Bootstrap, Semantic UI, Bulma, and so on
 * Mobile Design (Responsive Design)
 * The modern website UI standard: page displays (layout, style, etc.) should adapt automatically to the type (and size) of the device being used to access the website. It is important to pay the most attention to mobile design since more mobile devices are accessing the internet than computers now.
 * Knowledge of Content Management Systems
@@ -32,4 +28,17 @@ These responsibilities, however, can only be fulfilled when the frontend develop
 
 ## Front End Developer Hourly Rates and Salary
 
-In the U.S., the pay is generally around $70,000 to $120,000 per year. 
+In the United States, front-end developers average between $70,000 to $120,000 per year. 
+
+## Sources
+
+* https://procoders.tech/blog/full-stack-vs-backend-vs-frontend-developer-comparsion
+* https://frontendmasters.com/books/front-end-handbook/2018/what-is-a-FD.html
+* https://en.wikipedia.org/wiki/Front-end_web_development
+* https://javascript.works-hub.com/learn/front-end-development-roadmap-for-2021-b08ed
+
+### Page created by:
+
+Ryan A. Novelli<br/>
+[LinkedIn](https://www.linkedin.com/in/ryan-novelli)<br/>
+[GitHub](https://github.com/RANovelli)
