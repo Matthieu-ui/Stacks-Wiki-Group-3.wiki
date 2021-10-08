@@ -1,4 +1,12 @@
-
 ## What stack should you use and why?
 
-General information about our project.
+This WikiProject discusses what a stack is, front-end and back-end development, the different types of stacks that are available to learn and use, and the pros and cons of these. 
+
+## [Table of Contents](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/Table-of-Contents) 
+
+* [Home](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki)
+* [What is a Stack?](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/WHAT-A-STACK-IS%3F)
+* [Front-End Developer (Client-Side)](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/Front-End-Developer-(Client-Side))
+* [Back-End Stack Development](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/Backend-Stack-Development)
+* [The Different Types of Stacks](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/The-Different-Types-of-Stacks)
+* [Stack Pros and Cons](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/Stack-Pros-and-Cons)
