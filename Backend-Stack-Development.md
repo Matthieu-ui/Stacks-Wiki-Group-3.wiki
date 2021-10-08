@@ -6,13 +6,13 @@ The backend, also called server-side, refers to the internal parts of a website 
 ## The elements of a backend stack
 
 * Programming languages
-
+(for example: JavaScript, PHP, and Python)
 * Frameworks
-
+(for example: Laravel, Django, and Ruby on Rails)
 * Servers
-
+(for example: Apache, Nginx, and Microsoft’s IIS)
 * Databases
-
+(for example: MongoDB, PostgreSQL, and MySQL)
 
 
 ***
@@ -22,7 +22,7 @@ By Intisar Osman
 Citations:
 
 https://fullscale.io/blog/top-5-tech-stacks/
-https://learn.g2.com/backend-technology-stack
 https://engineering.csiworld.in/back-end-stack-guide-to-become-full-stack-developer-52edde214bc6
+https://learn.g2.com/backend-technology-stack
 
 
