@@ -13,38 +13,49 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
 ## MERN
 
-Pros 
+`Pros`
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
-Cons
+`Cons`
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
 
 ## Django
 
-Pros 
+`Pros`
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
-Cons
+`Cons`
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
 
 
 ## Ruby on Rails
 
-Pros 
+`Pros`
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
-Cons
+`Cons`
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
 
 
 ## LAMP
 
-Pros 
+`Pros`
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
-Cons
+`Cons`
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
 
 
 
