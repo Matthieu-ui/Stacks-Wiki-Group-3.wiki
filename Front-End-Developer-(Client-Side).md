@@ -41,5 +41,4 @@ In the United States, front-end developers average between $70,000 to $120,000 p
 ### Page created by:
 
 Ryan A. Novelli<br/>
-[LinkedIn](https://www.linkedin.com/in/ryan-novelli)<br/>
-[GitHub](https://github.com/RANovelli)
+[LinkedIn](https://www.linkedin.com/in/ryan-novelli) | [GitHub](https://github.com/RANovelli)
