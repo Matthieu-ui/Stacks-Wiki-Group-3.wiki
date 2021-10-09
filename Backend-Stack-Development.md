@@ -14,10 +14,6 @@ The backend, also called server-side, refers to the internal parts of a website 
 * Databases
 (for example: MongoDB, PostgreSQL, and MySQL)
 
-## Responsibilities of Backend Developers
-
-Backend developers write code that focuses on building the functions that power the application they’re working on. To sum up, they are responsible for writing APIs, writing code to interact with databases, creating libraries, working on business processes and data architecture.
-
 ## Backend languages
 
 Backend programming can either be object-oriented or functional.
@@ -31,6 +27,11 @@ Popular backend languages:
 * Python
 * SQL
 * JavaScript
+
+
+## Responsibilities of Backend Developers
+
+Backend developers write code that focuses on building the functions that power the application they’re working on. To sum up, they are responsible for writing APIs, writing code to interact with databases, creating libraries, working on business processes and data architecture.
 
 
 ***
