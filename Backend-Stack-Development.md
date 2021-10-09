@@ -48,4 +48,6 @@ https://learn.g2.com/backend-technology-stack
 
 https://learntocodewith.me/posts/backend-development/
 
+https://sagaratechnology.medium.com/what-languages-are-used-for-back-end-development-71a8a10c135c
+
 
