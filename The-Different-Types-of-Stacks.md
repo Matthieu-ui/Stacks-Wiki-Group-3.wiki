@@ -39,14 +39,11 @@ The MEVN stack is similar to the MEAN stack except instead of Angular.js, it use
 ## Django
 
 Django, python and MySQL as Database
-
-
+Django is a python-based framework. Because Django comes with all the parts you need to create a web application, it is a full stack framework and is quick and easy to use. It is scalable and compatible with other client-side frameworks.
 
 ## Ruby on Rails
 
-Uses Ruby, PHP and MySQL
-
-
+Ruby on Rails is a stack which uses Ruby as its programming language. Ruby on Rails is a model-view-controller framework (MVC), meaning its structure is divided into 3 parts (model, view, and controller). The model represents the data and business logic, the view represents the visual aspect of the data, and the controller is the bridge between the two- taking the data from the model and sending it to the view to be rendered. Because Ruby can be used for both the front-end and back-end framework, it is a full stack. Ruby is also an easy language to learn, making it developer-friendly.
 
 ## LAMP
 
@@ -69,4 +66,5 @@ Written by Hanan Osman
 * https://dzone.com/articles/7-top-web-development-technology-stacks-for-2021
 * https://www.geeksforgeeks.org/what-is-full-stack-development/
 * https://pratikmistry.medium.com/top-5-technology-stacks-to-nail-your-2021-software-project-ca26d8ab0ad8
-* https://www.geeksforgeeks.org/when-to-use-django-comparison-with-other-development-stacks/
+* https://www.geeksforgeeks.org/django-introduction-and-installation/
+* https://medium.com/stackavenue/m-v-c-architecture-of-ruby-on-rails-9712719a69ed#:~:text=Ruby%20on%20Rails%20uses%20the,the%20user%20interface%20and%20application
