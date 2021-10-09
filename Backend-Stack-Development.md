@@ -21,14 +21,14 @@ Backend developers write code that focuses on building the functions that power 
 ## Backend languages
 
 Backend programming can either be object-oriented or functional.
-There are two types of languages: static (content doesn’t change much) and dynamic (flexible; content changes and can be customized according to data stored in the database). 
+There are two types of languages: static (content doesn’t change much) and dynamic (flexible; content changes and can be customized according to data stored in the database). Backend programming languages used for dynamic websites usually are C, C++, Java, Ruby, PHP, .Net and Python.
 
 Popular backend languages:
-* Java (dynamic)
-* PHP (dynamic)
-* .NET (C#, VB; dynamic) 
-* Ruby (dynamic)
-* Python (dynamic)
+* Java
+* PHP
+* .NET (C#, VB)
+* Ruby
+* Python
 * SQL
 * JavaScript
 
