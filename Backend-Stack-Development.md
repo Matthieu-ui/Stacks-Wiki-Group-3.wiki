@@ -18,6 +18,21 @@ The backend, also called server-side, refers to the internal parts of a website 
 
 Backend developers write code that focuses on building the functions that power the application they’re working on. To sum up, they are responsible for writing APIs, writing code to interact with databases, creating libraries, working on business processes and data architecture.
 
+## Backend languages
+
+Backend programming can either be object-oriented or functional.
+There are two types of languages: static (content doesn’t change much) and dynamic (flexible; content changes and can be customized according to data stored in the database). 
+
+Popular backend languages:
+* Java (dynamic)
+* PHP (dynamic)
+* .NET (C#, VB; dynamic) 
+* Ruby (dynamic)
+* Python (dynamic)
+* SQL
+* JavaScript
+
+
 ***
 
 By Intisar Osman
