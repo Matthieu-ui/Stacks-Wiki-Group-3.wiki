@@ -13,4 +13,4 @@ WHAT IS A STACK: An application consists of a set of functions working together 
 * https://lithiosapps.com
 * https://
 * https://
-* https://developer.mozilla.org/en-US/docs/Web
+* https://
