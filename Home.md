@@ -5,7 +5,7 @@ This WikiProject discusses what a stack is, front-end and back-end development, 
 ## [Table of Contents](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/Table-of-Contents) 
 
 * [Home](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki)
-* [What is a Stack?](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/WHAT-A-STACK-IS%3F)
+* [What is a Stack?](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/WHAT-IS-A-STACK%3F%3F%3F%3F)
 * [Front-End Developer (Client-Side)](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/Front-End-Developer-(Client-Side))
 * [Back-End Stack Development](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/Backend-Stack-Development)
 * [The Different Types of Stacks](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/The-Different-Types-of-Stacks)
