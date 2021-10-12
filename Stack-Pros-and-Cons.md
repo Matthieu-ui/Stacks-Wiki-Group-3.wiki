@@ -6,12 +6,8 @@ MongoDB, Express.js, AngularJS, and Node.js make up the MEAN development stack. 
                       
 `Pros`
 
-
-* Timesaving  
-* Open source 
-* Cost effective 
-
- 
+* Highly efficient (full JS stack – Client & Server side) 
+* Cost effective (open source) 
 
 `Cons`
 
@@ -21,16 +17,23 @@ MongoDB, Express.js, AngularJS, and Node.js make up the MEAN development stack. 
 
 ***
 
-
 ## MERN
+
+MongoDB, Express.js, React.js, and Node.js make up the Mern Development stack. Mern is another full JavaScript stack and is similar to the MEAN stack. What differs is the MERN stack utilizes React.js which is the best, and most popular front-end development framework.  
 
 `Pros`
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+* Highly efficient (full JS stack – Client & Server side)  
+* UI Rendering and performance (React.js - better than Angular.js) 
+* Error prevention (Angular.js uses Typescript; React.js catches errors by design.  
+* Cost effective (open source) 
 
 `Cons`
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+* React.js (productivity) 
+* Not a relational database (Corporate standard) 
+* Large scale Projects (Harder to manage – Not the best team stack) 
+
 ***
 
 ## Django
