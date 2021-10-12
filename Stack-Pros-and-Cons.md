@@ -77,7 +77,11 @@ Created by Matthieu Felker
 
 Citations: 
 
-Nagar, T. (2021, October 5). Know the advantages and disadvantages of mean stack & PHP development. Website Development And Mobile App Development Company In USA. [https://devtechnosys.com/insights/mean-stack-development-vs-php-development-advantages-and-disadvantages/](https://devtechnosys.com/insights/mean-stack-development-vs-php-development-advantages-and-disadvantages/)
+Nagar, T. (2021, October 5). Know advantages and disadvantages of mean stack & PHP development. Website Development And Mobile App Development Company In USA. [https://devtechnosys.com/insights/mean-stack-development-vs-php-development-advantages-and-disadvantages/ ](https://devtechnosys.com/insights/mean-stack-development-vs-php-development-advantages-and-disadvantages/ )
+
+Tyagi, D. (2020, July 5). Why choose MERN stack? Medium. [https://medium.com/aeologic/why-choose-mern-stack-323b4d95e4ea ](https://medium.com/aeologic/why-choose-mern-stack-323b4d95e4ea )
+
+ 
 
 
  
