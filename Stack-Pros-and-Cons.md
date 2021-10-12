@@ -60,13 +60,21 @@ Django is a python-powered framework, it is powerful and ideal for large project
 
 ## Ruby on Rails
 
+Ruby on Rails is a server-side web application framework. The use of the Rails framework is a personal preference. Ruby is a high-level programming language much like Perl or Python. This framework contains everything needed to produce database-driven web apps very quickly.    
+
 `Pros`
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+* Cost-effective (open source)  
+* Rapid development. 
+* Jump between projects. (Self-documenting) 
+* Good testing frameworks. 
+* Ideal for unique, complex projects. 
 
 `Cons`
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+* Not supported by all web hosting services. (Supported by Heroku and EngineYard, etc.) 
+* Performance/ limitations (other frameworks are faster, Java, C, etc.)
+ 
 ***
 
 
@@ -93,8 +101,10 @@ Tyagi, D. (2020, July 5). _Why choose MERN stack? Medium._ [https://medium.com/a
 
 _Advantages & disadvantages of Django framework_ | Codecondo. (2020, October 8). Web Development & Technology Resources - CodeCondo. [https://codecondo.com/pros-cons-of-django-framework/ ](https://codecondo.com/pros-cons-of-django-framework/ )
 
- 
+_Ruby on Rails: What it is and why you should use it for your web app._ (2019, November 12). Bit Zesty. [https://bitzesty.com/2014/03/03/ruby-on-rails-what-it-is-and-why-we-use-it-for-web-applications/ ](https://bitzesty.com/2014/03/03/ruby-on-rails-what-it-is-and-why-we-use-it-for-web-applications/ )
 
+
+_What is Ruby on Rails & why you should use it for your web application. _(2021, May 15). Mindbowser. [https://www.mindbowser.com/what-is-ruby-on-rails/ ](https://www.mindbowser.com/what-is-ruby-on-rails/ )
 
  
 
