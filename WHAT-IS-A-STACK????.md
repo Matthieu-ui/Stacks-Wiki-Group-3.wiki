@@ -7,11 +7,11 @@ The term "solution stack" has, historically, included hardware components as par
 
 2. Examples of layers of Stack in acronyms: 
 
-   a. BCHS b. ELK c. GANETI d. LAMP e. Lapp f. GLASS
+   a. BCHS  b. ELK  c. GANETI  d. LAMP  e. Lapp  f. GLASS
 
 3. POPULAR STACKS LIST:
 
-*  a. MEAN STACK b. MERN c. DJANGO d. RAILS e. LAMP 
+*  a. MEAN STACK  b. MERN  c. DJANGO  d. RAILS  e. LAMP 
 
   Last of all, Software companies bundle together (components) and market them as single software stack for different purposes. 
  
