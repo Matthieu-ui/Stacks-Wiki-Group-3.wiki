@@ -13,7 +13,7 @@ This WikiProject discusses what a stack is, front-end and back-end development, 
 
 Group members: 
 [Matthieu Felker](https://github.com/Cachecode)
-[Home](https://github.com/Cachecode)
-[Home](https://github.com/Cachecode)
-[Home](https://github.com/Cachecode)
-https://github.com/heosman
+[Ryan A. Novelli](https://github.com/RANovelli)
+[Hanan Osman](https://github.com/heosman)
+[Intisar Osman](https://github.com/intisarosman1)
+[William Anderson](https://github.com/sstar691969)
