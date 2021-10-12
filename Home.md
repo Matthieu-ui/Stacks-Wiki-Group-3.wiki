@@ -13,7 +13,7 @@ This WikiProject discusses what a stack is, front-end and back-end development, 
 
 
 
-Group members: 
+### Group members: 
 
 [Matthieu Felker](https://github.com/Cachecode)
 
