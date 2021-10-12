@@ -4,7 +4,7 @@
 
 * [What is a stack?](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/WHAT-IS-A-STACK%3F%3F%3F%3F)
 
-* [Front-End Developer](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/Front-End-Developer-(Client-Side))
+* [Front-End Stack Development](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/Front-End-Developer-(Client-Side))
 
 * [Backend Stack Development](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/Backend-Stack-Development)
 
