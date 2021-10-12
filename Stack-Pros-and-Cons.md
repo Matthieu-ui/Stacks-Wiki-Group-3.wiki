@@ -89,7 +89,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 ***
 
-Created by Matthieu Felker
+Created by: **Matthieu Felker**
 
 [Matthieufelker.com](http://matthieufelker.herokuapp.com/)
 
