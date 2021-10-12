@@ -47,7 +47,6 @@ Django is a python-powered framework, it is powerful and ideal for large project
 * Easily work with databases – High-end computation thanks to Python generates an advantage.  
 * Impressive Libraries. 
 * Open-source. 
-
 * Ideal for protectionists.  
 
 `Cons`
