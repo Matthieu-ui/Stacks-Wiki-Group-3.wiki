@@ -12,8 +12,13 @@ This WikiProject discusses what a stack is, front-end and back-end development, 
 * [Stack Pros and Cons](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/Stack-Pros-and-Cons)
 
 Group members: 
+
 [Matthieu Felker](https://github.com/Cachecode)
+
 [Ryan A. Novelli](https://github.com/RANovelli)
+
 [Hanan Osman](https://github.com/heosman)
+
 [Intisar Osman](https://github.com/intisarosman1)
+
 [William Anderson](https://github.com/sstar691969)
