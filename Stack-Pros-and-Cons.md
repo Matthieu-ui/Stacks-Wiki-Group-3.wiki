@@ -104,7 +104,7 @@ _Advantages & disadvantages of Django framework_ | Codecondo. (2020, October 8).
 _Ruby on Rails: What it is and why you should use it for your web app._ (2019, November 12). Bit Zesty. [https://bitzesty.com/2014/03/03/ruby-on-rails-what-it-is-and-why-we-use-it-for-web-applications/ ](https://bitzesty.com/2014/03/03/ruby-on-rails-what-it-is-and-why-we-use-it-for-web-applications/ )
 
 
-_What is Ruby on Rails & why you should use it for your web application. _(2021, May 15). Mindbowser. [https://www.mindbowser.com/what-is-ruby-on-rails/ ](https://www.mindbowser.com/what-is-ruby-on-rails/ )
+_What is Ruby on Rails & why you should use it for your web application._ (2021, May 15). Mindbowser. [https://www.mindbowser.com/what-is-ruby-on-rails/ ](https://www.mindbowser.com/what-is-ruby-on-rails/ )
 
  
 
