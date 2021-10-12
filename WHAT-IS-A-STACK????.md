@@ -25,5 +25,5 @@ The term "solution stack" has, historically, included hardware components as par
 
 PAGE CREATED BY William L. Anderson 
 
-This site was built using [GITHUB](https://pages.github.com/).
+This site was built using [GITHUB](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/WHAT-IS-A-STACK%3F%3F%3F%3F)
 
