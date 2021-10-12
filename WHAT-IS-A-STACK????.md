@@ -1,4 +1,4 @@
->   WHAT IS A STACK?
+>  ## WHAT IS A STACK?
 In computing a solution stack or software stack is a set of software sub systems or components needed to created a complete platform that no additional software is needed to created a complete platform. 
 
 For example, to develop a web application the architect defines the stack as the target operating system, web server, database, and programming language. Another version of a stack is operating system, middleware, database, and programming language. Components of software stacks are developed by different developers from one another systems of an overall system are chosen together often enough that the particular set is referred to by a name representing the whole, rather than by naming the parts. The name (acronym) representing the individual components.
