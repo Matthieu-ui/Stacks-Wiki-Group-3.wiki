@@ -14,8 +14,9 @@ The term "solution stack" has, historically, included hardware components as par
 *  a. MEAN STACK  b. MERN  c. DJANGO  d. RAILS  e. LAMP 
 
   Last of all, Software companies bundle together (components) and market them as single software stack for different purposes. 
-### ###  
-__  SOURCES# 
+  
+
+  SOURCES 
 <!--using links below for rough draft only-->
 
 * https://en.wikipedia.org/wiki/solution_stack
