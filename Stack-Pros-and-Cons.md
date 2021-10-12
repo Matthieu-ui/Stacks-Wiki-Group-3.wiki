@@ -8,12 +8,16 @@ MongoDB, Express.js, AngularJS, and Node.js make up the MEAN development stack. 
 
 * Highly efficient (full JS stack – Client & Server side) 
 * Cost effective (open source) 
+* Node.js uses less memory (more connections) 
+* MongoDB (cloud database – modern apps) 
 
 `Cons`
 
 * Not a relational database (Corporate standard) 
 * Recently developed (Less support) 
 * Security concerns (criminals take advantage of newer software) 
+* JavaScript load times. 
+* Disabling JavaScript renders websites unusable. 
 
 ***
 
@@ -57,7 +61,6 @@ Django is a python-powered framework, it is powerful and ideal for large project
 
 ***
 
-
 ## Ruby on Rails
 
 Ruby on Rails is a server-side web application framework. The use of the Rails framework is a personal preference. Ruby is a high-level programming language much like Perl or Python. This framework contains everything needed to produce database-driven web apps very quickly.    
@@ -77,16 +80,27 @@ Ruby on Rails is a server-side web application framework. The use of the Rails f
  
 ***
 
-
 ## LAMP
+
+Linux, Apache, MySQL, and PHP. The LAMP stack functions with Linux as an operating system, Apache as the webserver, using PHP as a scripting language, which runs alongside MySQL as a management system- the relational database. The LAMP development stack is one of the most commonly used. 	 
 
 `Pros`
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+* Good platform for beginners. (Easy to deploy web apps) 
+* Linux, Apache, and PHP have been around 20+ years 
+* Scalability (grow or shrink based on requirements) 
+* Secure.
+* Customization.
+* Large supportive community. 
+
 
 `Cons`
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+* MEAN will eventually replace LAMP 
+* LAMP locks OS to Linux (only supports Linux) 
+* No frontend framework 
+* Hard to switch between client and server side. 
+
 ***
 
 Created by: **Matthieu Felker**
@@ -107,6 +121,7 @@ _Ruby on Rails: What it is and why you should use it for your web app._ (2019, N
 _What is Ruby on Rails & why you should use it for your web application._ (2021, May 15). Mindbowser. [https://www.mindbowser.com/what-is-ruby-on-rails/ ](https://www.mindbowser.com/what-is-ruby-on-rails/ )
 
  
+_LAMP vs. MEAN: What's the difference between two stacks._ (2021, June 10). Knowledge Base by phoenixNAP. [https://phoenixnap.com/kb/mean-vs-lamp](https://phoenixnap.com/kb/mean-vs-lamp)
 
-
+_6 benefits of using LAMP as a web development platform._ (2020, September 19). Pattem Digital. [https://pattemdigital.com/insight/benefits-of-lamp-stack](https://pattemdigital.com/insight/benefits-of-lamp-stack)
 
