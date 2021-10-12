@@ -10,3 +10,10 @@ This WikiProject discusses what a stack is, front-end and back-end development, 
 * [Back-End Stack Development](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/Backend-Stack-Development)
 * [The Different Types of Stacks](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/The-Different-Types-of-Stacks)
 * [Stack Pros and Cons](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/Stack-Pros-and-Cons)
+
+Group members: 
+[Home](https://github.com/Cachecode)
+[Home](https://github.com/Cachecode)
+[Home](https://github.com/Cachecode)
+[Home](https://github.com/Cachecode)
+https://github.com/heosman
