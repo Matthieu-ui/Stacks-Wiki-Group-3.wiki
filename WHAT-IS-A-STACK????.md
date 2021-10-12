@@ -23,7 +23,7 @@ The term "solution stack" has, historically, included hardware components as par
 * https://lithiosapps.com [google];SOURCE BRENDAN MICHAELSON
 * https://sumologic.com [google]
 
-PAGE CREATED BY [William L. Anderson](https://github.com/sstar69)
+PAGE CREATED BY [William L. Anderson](https://github.com/sstar691969)
  
 
 This site was built using [GITHUB](https://github.com)
