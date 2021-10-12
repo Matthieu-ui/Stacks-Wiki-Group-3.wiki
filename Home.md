@@ -12,7 +12,7 @@ This WikiProject discusses what a stack is, front-end and back-end development, 
 * [Stack Pros and Cons](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/Stack-Pros-and-Cons)
 
 Group members: 
-[Home](https://github.com/Cachecode)
+[Matthieu Felker](https://github.com/Cachecode)
 [Home](https://github.com/Cachecode)
 [Home](https://github.com/Cachecode)
 [Home](https://github.com/Cachecode)
