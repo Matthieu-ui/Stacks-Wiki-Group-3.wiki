@@ -1,11 +1,11 @@
 ## Pros and Cons When Using Different Development Stacks.
 
 ## MEAN
-                      
 
+MongoDB, Express.js, AngularJS, and Node.js make up the MEAN development stack. These software's are open source and are JavaScript based. Together, this is a full-stack framework, it allows developers to produce web applications swiftly.
+                      
 `Pros`
 
-MongoDB, Express.js, AngularJS, and Node.js make up the MEAN development stack. These software's are open source and are JavaScript based. Together, this is a full-stack framework, it allows developers to produce web applications swiftly.  
 
 * Timesaving  
 * Open source 
