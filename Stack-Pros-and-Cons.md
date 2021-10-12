@@ -38,13 +38,24 @@ MongoDB, Express.js, React.js, and Node.js make up the Mern Development stack. M
 
 ## Django
 
+Django is a python-powered framework, it is powerful and ideal for large projects; Though the Python-Django stack is only really advantageous in certain development situations.  
+
 `Pros`
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+* Security: Django is great for large projects with sensitive data (Built-in * features – CSRF and SQL injections) 
+* Machine learning – Django is used for algorithmic and predictive features – Ex: utilized in websites like YouTube and Facebook. 
+* Easily work with databases – High-end computation thanks to Python generates an advantage.  
+* Impressive Libraries. 
+* Open-source. 
+
+* Ideal for protectionists.  
 
 `Cons`
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+* Not easy to master – Python as a language may be easy to pick up; Django on the other hand is not as easy. Knowledge of Django is a good skill to have in certain fields.  
+* Not the best choice for smaller projects. (Flask) 
+* Massive framework (Has its draws within the community) 
+
 ***
 
 
@@ -77,9 +88,11 @@ Created by Matthieu Felker
 
 Citations: 
 
-Nagar, T. (2021, October 5). Know advantages and disadvantages of mean stack & PHP development. Website Development And Mobile App Development Company In USA. [https://devtechnosys.com/insights/mean-stack-development-vs-php-development-advantages-and-disadvantages/ ](https://devtechnosys.com/insights/mean-stack-development-vs-php-development-advantages-and-disadvantages/ )
+Nagar, T. (2021, October 5). _Know advantages and disadvantages of mean stack & PHP development._ Website Development And Mobile App Development Company In USA. [https://devtechnosys.com/insights/mean-stack-development-vs-php-development-advantages-and-disadvantages/ ](https://devtechnosys.com/insights/mean-stack-development-vs-php-development-advantages-and-disadvantages/ )
 
-Tyagi, D. (2020, July 5). Why choose MERN stack? Medium. [https://medium.com/aeologic/why-choose-mern-stack-323b4d95e4ea ](https://medium.com/aeologic/why-choose-mern-stack-323b4d95e4ea )
+Tyagi, D. (2020, July 5). _Why choose MERN stack? Medium._ [https://medium.com/aeologic/why-choose-mern-stack-323b4d95e4ea ](https://medium.com/aeologic/why-choose-mern-stack-323b4d95e4ea )
+
+_Advantages & disadvantages of Django framework_ | Codecondo. (2020, October 8). Web Development & Technology Resources - CodeCondo. [https://codecondo.com/pros-cons-of-django-framework/ ](https://codecondo.com/pros-cons-of-django-framework/ )
 
  
 
