@@ -1,16 +1,25 @@
+>   WHAT IS A STACK?
+In computing a solution stack or software stack is a set of software sub systems or components needed to created a complete platform that no additional software is needed to created a complete platform. 
 
-WHAT IS A STACK: 
+For example, to develop a web application the architect defines the stack as the target operating system, web server, database, and programming language. Another version of a stack is operating system, middleware, database, and programming language. Components of software stacks are developed by different developers from one another systems of an overall system are chosen together often enough that the particular set is referred to by a name representing the whole, rather than by naming the parts. The name (acronym) representing the individual components.
 
-* a. Presentation Layer: is what the client sees when they access the application through a website or web-based application portal. 
+The term "solution stack" has, historically, included hardware components as part of a final product. Mixing both the hardware and software in layers of support.
 
-* b. Logic Layer: contains application logic and business rules that will help fulfill application requests. This layer makes calculations and decisions on how to process request while controlling data between the data and presentation layer.
+2. Examples of layers of Stack in acronyms: 
 
-* c. 
+   a)BCHS b)ELK c)GANETI d)LAMP e)Lapp f)GLASS
+
+3. POPULAR STACKS LIST:
+
+*  a)MEAN STACK b)MERN c)DJANGO d)RAILS e)LAMP 
+
+  Last of all, Software companies bundle together (components) and market them as single software stack for different purposes. 
+ 
 
 <!--using links below for rough draft only-->
 
 * https://en.wikipedia.org/wiki/solution_stack
-* https://lithiosapps.com [google]
+* https://lithiosapps.com [google];SOURCE BRENDAN MICHAELSON
 * https://sumologic.com [google]
 * https://
 * https://
