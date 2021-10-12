@@ -23,7 +23,7 @@ MongoDB, Express.js, AngularJS, and Node.js make up the MEAN development stack. 
 
 ## MERN
 
-MongoDB, Express.js, React.js, and Node.js make up the Mern Development stack. Mern is another full JavaScript stack and is similar to the MEAN stack. What differs is the MERN stack utilizes React.js which is the best, and most popular front-end development framework.  
+MongoDB, Express.js, React.js, and Node.js make up the Mern Development stack. Mern is another full JavaScript stack and is similar to the MEAN stack. What differs is the MERN stack utilizes React.js which is one of the most popular front-end development frameworks.  
 
 `Pros`
 
@@ -99,7 +99,7 @@ Linux, Apache, MySQL, and PHP. The LAMP stack functions with Linux as an operati
 * MEAN will eventually replace LAMP 
 * LAMP locks OS to Linux (only supports Linux) 
 * No frontend framework 
-* Hard to switch between client and server side. 
+* Hard to switch between client and server-side. 
 
 ***
 
