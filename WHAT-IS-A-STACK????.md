@@ -25,5 +25,5 @@ The term "solution stack" has, historically, included hardware components as par
 
 PAGE CREATED BY William L. Anderson 
 
-GITHUB
+This site was built using [GITHUB](https://pages.github.com/).
 
