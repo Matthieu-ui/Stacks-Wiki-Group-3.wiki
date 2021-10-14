@@ -9,7 +9,7 @@ This WikiProject discusses what a stack is, front-end and back-end development, 
 * [Front-End Stack Developement (Client-Side)](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/Frontend-Stack-Development-(Client-Side))
 * [Back-End Stack Development](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/Backend-Stack-Development)
 * [The Different Types of Stacks](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/The-Different-Types-of-Stacks)
-* [Stack Pros and Cons](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/Stack-Pros-and-Cons)
+* [Stack Pros and Con# ## ### * s](https://github.com/Cachecode/Stacks-Wiki-Group-3/wiki/Stack-Pros-and-Cons)
 
 
 
