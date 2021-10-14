@@ -1,4 +1,4 @@
-There are many different types of technology stacks, each with their own benefits depending on the user and their needs.
+There are many different types of technology stacks, each with their own benefits depending on the developer and their needs.
 
 ## MEAN
 
