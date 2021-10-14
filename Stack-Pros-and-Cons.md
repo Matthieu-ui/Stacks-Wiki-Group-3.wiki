@@ -46,7 +46,7 @@ Django is a python-powered framework, it is powerful and ideal for large project
 
 `Pros`
 
-* Security: Django is great for large projects with sensitive data (Built-in * features – CSRF and SQL injections) 
+* Security: Django is great for large projects with sensitive data (Built-in * features – Cross-site request forgery and SQL injections) 
 * Machine learning – Django is used for algorithmic and predictive features – Ex: utilized in websites like YouTube and Facebook. 
 * Easily work with databases – High-end computation thanks to Python generates an advantage.  
 * Impressive Libraries. 
