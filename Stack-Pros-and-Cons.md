@@ -8,8 +8,8 @@ MongoDB, Express.js, AngularJS, and Node.js make up the MEAN development stack. 
 
 * Highly efficient (full JS stack – Client & Server side) 
 * Cost effective (open source) 
-* Node.js uses less memory (more connections) 
-* MongoDB (cloud database – modern apps) 
+* Node.js uses less memory (more connections - write JS on server) 
+* MongoDB (cloud database – modern apps - big data) 
 
 `Cons`
 
