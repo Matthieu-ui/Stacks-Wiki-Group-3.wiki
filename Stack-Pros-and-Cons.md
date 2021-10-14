@@ -107,7 +107,7 @@ Created by: **Matthieu Felker**
 
 [Matthieufelker.com](http://matthieufelker.herokuapp.com/)
 
-Citations: 
+references: 
 
 Nagar, T. (2021, October 5). _Know advantages and disadvantages of mean stack & PHP development._ Website Development And Mobile App Development Company In USA. [https://devtechnosys.com/insights/mean-stack-development-vs-php-development-advantages-and-disadvantages/ ](https://devtechnosys.com/insights/mean-stack-development-vs-php-development-advantages-and-disadvantages/ )
 
